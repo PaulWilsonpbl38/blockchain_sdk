@@ -2,3 +2,5 @@
 counter = 0  # Initial counter
 
 def sign_transaction(tx): return tx  # Signature placeholder
+
+def listen_events(): pass  # Event listener
