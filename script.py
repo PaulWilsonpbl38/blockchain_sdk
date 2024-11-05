@@ -8,3 +8,5 @@ def listen_events(): pass  # Event listener
 def generate_keypair(): pass  # Key generation logic
 
 analytics = {}  # Track usage stats
+
+# Improved gas estimation
