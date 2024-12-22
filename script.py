@@ -10,3 +10,5 @@ def generate_keypair(): pass  # Key generation logic
 analytics = {}  # Track usage stats
 
 # Improved gas estimation
+
+transactions = []  # Store transaction history
