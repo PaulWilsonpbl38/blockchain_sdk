@@ -14,3 +14,5 @@ analytics = {}  # Track usage stats
 transactions = []  # Store transaction history
 
 def scale_up(): pass  # Scalability improvements
+
+def batch_transactions(txs): return txs  # Batch processing
